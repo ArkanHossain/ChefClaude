@@ -1,0 +1,259 @@
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/Inter/Inter_28pt-Regular.ttf");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/Inter/Inter_28pt-Medium.ttf");
+  font-weight: 500;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+  font-family: "Inter";
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background: #e8e8e8;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+
+  width: 100vw;
+  max-width: 720px;
+
+  background-color: #fafaf8;
+}
+
+.main {
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+
+  width: 100%;
+  max-width: 720px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  background-color: white;
+
+  width: 100%;
+  height: 108px;
+
+  position: relative;
+  z-index: 1;
+
+  box-shadow:
+    0 1px 2px 0 rgba(0, 0, 0, 0.06),
+    0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  width: 43px;
+}
+
+.title {
+  font-size: 32px;
+  letter-spacing: -5%;
+}
+
+.add-ingredient-form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  height: 38px;
+}
+
+.add-ingredient-form > input {
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  padding: 0 13px;
+  box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+
+  flex: 1;
+  min-width: 0;
+  max-width: 400px;
+
+  font-size: 14px;
+}
+
+.add-ingredient-form > button {
+  font-family: Inter, sans-serif;
+  border-radius: 6px;
+  border: none;
+  background-color: #141413;
+  color: #fafaf8;
+  flex: 1;
+  min-width: 0;
+  max-width: 185px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.section {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  list-style: none;
+
+  font-size: 18px;
+  color: #475467;
+}
+
+ol {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  font-size: 18px;
+  color: #475467;
+}
+
+ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+  list-style-position: outside;
+}
+
+li::marker {
+  color: #141413;
+  font-weight: 500;
+}
+
+ul li::before {
+  content: "•";
+  margin-right: 5px;
+  color: #141413;
+}
+
+.get-a-recipe {
+  box-sizing: border-box;
+  width: 100%;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 42px;
+
+  background-color: #f0efeb;
+  border-radius: 10px;
+}
+
+.get-a-recipe h3 {
+  color: #141413;
+  font-weight: 500;
+}
+
+.get-a-recipe p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.get-a-recipe button {
+  height: 38px;
+  width: 115px;
+
+  border: none;
+  border-radius: 6px;
+  background-color: #d17557;
+
+  color: #fafaf8;
+}
+
+.get-a-recipe button:hover {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+th,
+strong {
+  color: #141413;
+}
+
+.recipe-container {
+  color: #475467;
+
+  overflow-x: auto;
+}
+
+.recipe-container h2 {
+  font-size: 30px;
+}
+
+.recipe-container h3 {
+  font-size: 23px;
+}
+
+.recipe-container td,
+li {
+  font-size: 16px;
+}
+
+.recipe-container table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  margin: 1rem 0;
+}
+
+.recipe-container th,
+.recipe-container td {
+  padding: 7px 14px;
+  border: 1px solid #ddd;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.recipe-container th {
+  font-weight: 600;
+  background-color: #f3f4f6;
+}
+
+.recipe-container td {
+  line-height: 1.5;
+}
+
+@media (max-width: 540px) {
+  .main {
+    padding: 60px 20px;
+  }
+
+  .get-a-recipe {
+    padding: 0 20px;
+}
+}
