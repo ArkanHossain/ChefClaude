@@ -41,6 +41,8 @@ export async function fetchRecipe(ingredients) {
 
   const data = await response.json();
 
+  console.log("API Key exists:", Boolean(import.meta.env.VITE_GROQ_API_KEY));
+
   if (!response.ok) {
     console.error("Groq API Error:", data);
     throw new Error(data.error?.message || "Failed to fetch recipe");
