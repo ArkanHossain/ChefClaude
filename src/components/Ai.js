@@ -21,7 +21,7 @@ export async function fetchRecipe(ingredients) {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        Authorization: `Bearer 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`,
+        Authorization: `Bearer ${import.meta.env.VITE_GROQ_API_KEY}`,
       },
       body: JSON.stringify({
         model: "openai/gpt-oss-20b",
